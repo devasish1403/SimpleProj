@@ -1,0 +1,16 @@
+{
+ 
+    "validCredentials": {
+        "sauseurl":"https://www.saucedemo.com/",
+        "username":"standard_user",
+        "password":"secret_sauce"
+        
+    },
+        "inValidCredentials": {
+        "sauseurl":"https://www.saucedemo.com/",
+        "username":"standard_user1",
+        "password":"secret_sauce1"
+        
+    }
+
+}

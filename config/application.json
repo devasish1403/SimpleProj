@@ -2,6 +2,9 @@
   "playwright": {
     "baseUrl": "https://playwright.dev",
     "getStartedUrl": "https://playwright.dev/docs/intro",
-    "testUrl": "https://testautomationpractice.blogspot.com/"
+    "testUrl": "https://testautomationpractice.blogspot.com/",
+   
+    
+
 }
 }
